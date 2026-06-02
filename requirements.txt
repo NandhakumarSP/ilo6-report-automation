@@ -1,0 +1,6 @@
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+python-docx>=0.8.11
+pyinstaller>=5.13.0
+pillow>=10.3.0
+docx2pdf>=0.1.8

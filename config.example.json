@@ -1,0 +1,12 @@
+[
+  {
+    "url": "192.168.1.100",
+    "username": "your-ilo-username",
+    "password": "your-ilo-password"
+  },
+  {
+    "url": "192.168.1.101",
+    "username": "your-ilo-username",
+    "password": "your-ilo-password"
+  }
+]
